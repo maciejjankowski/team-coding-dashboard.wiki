@@ -17,8 +17,13 @@ tore-session-state --app=https://docs.google.com/presentation/d/e/.../pub?start=
 ````
 
 
+
 ## Chromium clean startup
 ````
 sed -i 's/"exited_cleanly":false/"exited_cleanly":true/' ~/.config/chromium/Default/Preferences
 sed -i ‘s/”exit_type”: “Crashed”/”exit_type”: “Normal”/’ ~/.config/chromium/Default/Preferences
 ````
+
+## disable screen blanking
+* https://raspberrypi.stackexchange.com/questions/752/how-do-i-prevent-the-screen-from-going-blank
+* https://unix.stackexchange.com/questions/8056/disable-screen-blanking-on-text-console
